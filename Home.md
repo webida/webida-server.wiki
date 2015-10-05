@@ -2,4 +2,4 @@
 
 ## Basics
 
-* [System Apps]
+* [[System Apps|basics-system-applications]]
