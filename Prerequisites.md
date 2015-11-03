@@ -89,9 +89,11 @@ $ cat id webida > /tmp/webida.id
 
 ### Setting DNS (optional) 
 
-If you will use reverse proxy server, webida servers can only be accessed by domain names, not by IP address. Set webida server domain names on DNS server. Or set domain names in local /etc/hosts file for tests, like this. 
+By default, each unit service (server module) of Webida servers owns its own port to serve (from 5001~5010 under default configuration) If you want to provide webida services under plain http/https port only, then request from client (browser) should be proxied via reverse proxy server and each unit should be accessed by domain names only, not by IP address. 
 
-Each domain shoulbe be bound to each module's service port in configuration file. 
+Set webida server domain names on DNS server. Or set domain names in local /etc/hosts file for tests, like this. 
+
+Each domain should be be bound to each module's service port in configuration file. 
 
 ```
 127.0.0.1   webida.mine
