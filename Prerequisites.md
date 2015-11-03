@@ -100,11 +100,9 @@ $ cat id webida > /tmp/webida.id
 
 By default, each unit service (server module) of Webida servers owns its own port to serve (from 5001~5010 under default configuration) If you want to provide webida services under plain http/https port only, especially for public service, then request from client (browser) should be proxied via reverse proxy and each unit should be accessed by domain names only, not by IP address or single host domain name as default configuration.  
 
-Set webida server domain names on DNS server. Or set domain names in local /etc/hosts file for tests, like this. (You should set the hosts file in every machine from where you want to access Webida server. ) 
+Set webida server domain names on DNS server. Or set domain names in local /etc/hosts file for tests, like following example. (You should set the hosts file in every machine from where you want to access Webida server. ) 
 
-Each domain should be be bound to each module's service port in configuration file. 
-
-```
+``` 
 127.0.0.1   webida.mine
 127.0.0.1   auth.webida.mine
 127.0.0.1   fs.webida.mine
@@ -117,6 +115,8 @@ Each domain should be be bound to each module's service port in configuration fi
 127.0.0.1   debug.webida.mine
 127.0.0.1   cors.webida.mine
 ```
+
+Each domain should be be bound to each module's service port in the configuration file of Webida server. 
 
 ## LXC Container
 
