@@ -16,7 +16,11 @@ System requirements - minimal
 
 ## Install Dependencies
 
-### Install System Packages
+1. install system packages via apt-get 
+2. install node.js & required global modules
+3. prepare database 
+
+#### Install System Packages
 
 ```
 $ sudo apt-get install -y make gcc g++ libattr1-dev lxc 
@@ -32,7 +36,7 @@ You can install Oracle JDK instead of Open JDK. Just keep 'java & javac' binary 
 * git is required to use 'git' feature in Webida IDE
 * mysql-client is required to access MySQL server, where users credential, ACL and other important stuffs are indexed. 
 
-### Install Node.js (test on version **4.2.1**) 
+#### Install Node.js (test on version **4.2.1**) 
 
 Download the latest long-term-support pre-built binary from nodejs website [http://nodejs.org/download](http://nodejs.org/download) and copy it to /usr/local. currently, Weibda supports nodejs 4.x only. 
 (We'll test on Nodejs 5.x, soon) Since some node modules that Webida server depends on are using native
@@ -46,7 +50,7 @@ $ cd node-v4.2.1-linux-x64
 $ sudo cp -r * /usr/local/
 ```
 
-### Install Node.js global modules 
+#### Install Node.js global modules 
 
 **If you want to work with root account, be sure to have /usr/local/bin is on your path**
  
@@ -56,7 +60,7 @@ Install -g grunt-cli pac forever
 * pac, grunt-cli is needed to build webida system apps, including IDE & dashboard
 * forever is needed to run Webida server with provided upstart configuration files 
 
-## Install Database 
+## Prepare Database 
 
 Install mysql packages and create the user/database. 
 * database name : "webida" 
@@ -76,7 +80,7 @@ If you are using some 'external' database, create webida user & database to your
 
 ## System set-up 
 
-### add webida user 
+#### add webida user 
 
 Webida servers should be run as webida user, with right of sudo. 
 
