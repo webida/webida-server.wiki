@@ -1,5 +1,3 @@
-# Prerequisites
-
 ## System Requirements
 
 Currently, webida server officially supports x64 Ubuntu only (tested on 14.04.3). To install Webida in other Linux distribution, read whole installation manual cafeully and configure your system with equivalent packages & tools. 
