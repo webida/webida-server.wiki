@@ -2,7 +2,7 @@
 
 ## Installation & Run
 
-- [[Prerequisite]]
+- Prerequisite ([[en|prerequisite-en]]/[[ko|prerequisite-ko]])
 - [[Configurations]]
 - [[Installation]]
 - [[Installation on VM image]]
