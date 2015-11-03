@@ -1,10 +1,10 @@
-## Summary
+# Summary
 
 1. create and run container 
 2. prepare container : add user, git command script & packages 
 3. stop container & configure LXC network 
 
-## Create & Run Container
+# Create & Run Container
 
 ```
 $ cd /home/webida 
@@ -15,7 +15,7 @@ $ sudo lxc-start -n webida -f ./lxc/webida/config
 
 if you want to use some other directory to keep your container's root file system, you may have to set proper paths in Webida server configuration file. See [[Configuration]] what to change. 
 
-## Prepare the container 
+# Prepare the container 
 
 Saw container running? **Open another terminal** and set up the container. 
 
