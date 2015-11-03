@@ -50,8 +50,9 @@ $ sudo cp -r * /usr/local/
 
 ** If you want to work with root account, be sure to have /usr/local/bin is on your path **
  
+```
 Install -g grunt-cli pac forever 
-
+```
 
 ## Install Database 
 
