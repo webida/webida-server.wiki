@@ -53,6 +53,8 @@ $ sudo cp -r * /usr/local/
 ```
 Install -g grunt-cli pac forever 
 ```
+* pac, grunt-cli is needed to build webida system apps, including IDE & dashboard
+* forever is needed to run Webida server with provided upstart configuration files 
 
 ## Install Database 
 
@@ -62,13 +64,14 @@ Install mysql packages and create the user/database.
 
 ```
 $ sudo apt-get install mysql-server
-$ sudo mysqladmin -u root create webida -p // create "webida" database
-$ sudo mysql -u root -p webida // connect to "webida" database with root account
-mysql> GRANT ALL PRIVILEGES ON webida.* TO webida@localhost IDENTIFIED BY 'webida' WITH GRANT OPTION; // create webida account
+(set your mysql root password) 
+$ sudo mysqladmin -u root create webida -p 
+$ sudo mysql -u root -p webida 
+mysql> GRANT ALL PRIVILEGES ON webida.* TO webida@localhost IDENTIFIED BY 'webida' WITH GRANT OPTION;
 mysql> exit
 ```
 
-If you are using some 'external' database, create webida user & database to your DB server. But you should install mysql-client package on Webida Server. You can use your own DB password of course, setting the password in Webida server's configuration file. 
+If you are using some 'external' database, create webida user & database to your DB server and grant permissions. (But you should install mysql-client package on Webida Server, to access DB server) You can use your own DB password of course, setting the password in Webida server's configuration file. 
 
 
 ## System set-up 
