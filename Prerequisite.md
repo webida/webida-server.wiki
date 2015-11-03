@@ -21,7 +21,8 @@ System requirements - minimal
 ### Install System Packages
 
 ```
-$ sudo apt-get install -y make gcc g++ libattr1-dev lxc openjdk-7-jre git-svn mysql-client 
+$ sudo apt-get install -y make gcc g++ libattr1-dev lxc 
+$ sudo apt-get install -y openjdk-7-jre git-svn mysql-client 
 ```
 
 You can install Oracle JDK instead of Open JDK. Just keep 'java & javac' binary reachable to any users. 
@@ -61,7 +62,7 @@ Install mysql packages and create the user/database.
 * mysql account(id/pw) : "webida"/"webida"
 
 ```
-$ sudo apt-get install mysql-server mysql-client
+$ sudo apt-get install mysql-server
 $ sudo mysqladmin -u root create webida -p // create "webida" database
 $ sudo mysql -u root -p webida // connect to "webida" database with root account
 mysql> GRANT ALL PRIVILEGES ON webida.* TO webida@localhost IDENTIFIED BY 'webida' WITH GRANT OPTION; // create webida account
