@@ -109,6 +109,6 @@ Each domain should be be bound to each module's service port in configuration fi
 127.0.0.1   cors.webida.mine
 ```
 
-### LXC Container
+## LXC Container
 
 Before install webida server, create and config LXC container first. Read [[LXC Configuration]]
