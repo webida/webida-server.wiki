@@ -4,9 +4,9 @@
 
 - Prerequisite ([[en|prerequisite-en]] / [[ko|prerequisite-ko]])
 - [[Installation]]
-- [[Configurations]]
 - [[Installation on VM image]]
 - [[Advanced Installation]]
+- [[Configurations]]
 - [[Run]]
 - [[Uninstallation]]
 
