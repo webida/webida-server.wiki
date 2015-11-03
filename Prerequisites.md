@@ -14,11 +14,16 @@ System requirements - minimal
 * at least 512 MB RAM to run node.js & some container jobs including git & java compiler 
 * at least 2GB of disk space to save container root file system image, log, codes & other stuffs. 
 
-## Install Dependencies
+
+## Summary 
 
 1. install system packages via apt-get 
 2. install node.js & required global modules
 3. prepare database 
+4. prepare DNS (optional) 
+
+## Install Dependencies
+
 
 #### Install System Packages
 
