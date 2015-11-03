@@ -20,7 +20,7 @@ System requirements - minimal
 
 ```
 $ sudo apt-get install -y make gcc g++ libattr1-dev lxc 
-$ sudo apt-get install -y openjdk-7-jre git-svn mysql-client 
+$ sudo apt-get install -y openjdk-7-jdk git-svn mysql-client 
 ```
 
 You can install Oracle JDK instead of Open JDK. Just keep 'java & javac' binary reachable to any users. 
