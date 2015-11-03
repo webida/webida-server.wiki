@@ -96,11 +96,11 @@ $ cat id webida > /tmp/webida.id
 
 **You should know the uid/gid of webida user to set-up LXC container (or your docker image) properly. See /tmp/webida.id when you set-up the container image** 
 
-### Setting DNS (optional) 
+### Setting DNS (for public service only) 
 
-By default, each unit service (server module) of Webida servers owns its own port to serve (from 5001~5010 under default configuration) If you want to provide webida services under plain http/https port only, then request from client (browser) should be proxied via reverse proxy server and each unit should be accessed by domain names only, not by IP address. 
+By default, each unit service (server module) of Webida servers owns its own port to serve (from 5001~5010 under default configuration) If you want to provide webida services under plain http/https port only, especially for public service, then request from client (browser) should be proxied via reverse proxy and each unit should be accessed by domain names only, not by IP address or single host domain name as default configuration.  
 
-Set webida server domain names on DNS server. Or set domain names in local /etc/hosts file for tests, like this. 
+Set webida server domain names on DNS server. Or set domain names in local /etc/hosts file for tests, like this. (You should set the hosts file in every machine from where you want to access Webida server. ) 
 
 Each domain should be be bound to each module's service port in configuration file. 
 
