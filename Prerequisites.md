@@ -111,4 +111,4 @@ Each domain should be be bound to each module's service port in configuration fi
 
 ### LXC Container
 
-To create and config LXC container, read [[LXC Configuration]]
+Before install webida server, create and config LXC container first. Read [[LXC Configuration]]
