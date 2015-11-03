@@ -82,7 +82,7 @@ $ sudo adduser webida
 $ cat id webida > /tmp/webida.id
 ```
 
-** You should know the uid/gid of webida user to set-up LXC container (or your docker image) properly. See /tmp/webida.id when you set-up the container image ** 
+**You should know the uid/gid of webida user to set-up LXC container (or your docker image) properly. See /tmp/webida.id when you set-up the container image** 
 
 ### Setting DNS (optional) 
 
