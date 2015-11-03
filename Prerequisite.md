@@ -4,15 +4,15 @@ Currently, webida server officially supports x64 Ubuntu only (tested on 14.04.3)
 
 System requirements - recommended
 
-*   Ubuntu® 14.04 (64-bit)
-*   At least dual-core 2 GHz of CPU
-*   At least 4 GB of RAM memory
-*   At least (100 GB + number of users * 10 mb) of free disk space Local administrator authority
+* Ubuntu® 14.04 (64-bit)
+* At least dual-core 2 GHz of CPU
+* At least 4 GB of RAM memory
+* At least (100 GB + number of users * 10 mb) of free disk space Local administrator authority
 
 System requirements - minimal 
-*   Modern Linux system that can run node.js, git, LXC or Docker on common x86 machine
-*   at least 512 MB RAM to run node.js & some container jobs including git & java compiler 
-*   at least 2GB of disk space to save container root file system image, log, codes & other stuffs. 
+* Modern Linux system that can run node.js, git, LXC or Docker on common x86 machine
+* at least 512 MB RAM to run node.js & some container jobs including git & java compiler 
+* at least 2GB of disk space to save container root file system image, log, codes & other stuffs. 
 
 ## Install Dependencies
 
@@ -48,7 +48,7 @@ $ sudo cp -r * /usr/local/
 
 ### Install Node.js global modules 
 
-** If you want to work with root account, be sure to have /usr/local/bin is on your path **
+**If you want to work with root account, be sure to have /usr/local/bin is on your path**
  
 ```
 Install -g grunt-cli pac forever 
