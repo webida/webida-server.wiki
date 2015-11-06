@@ -141,9 +141,9 @@ If you want to run each server as different process, you can specify the server 
 
 #### Adding upstart configurations  
 
-As a sane operator, you may want to run/stop webida server after/before booting/shutting-down your system. There are some sample upstart configurations to install, in src/system-configs/upstart-configs
+As a sane operator, you may want to run/stop webida server after/before booting/shutting-down your system & want to respawn server process(es) on accidental crash. There are some sample upstart configuration files to install, in src/system-configs/upstart-configs/ 
 
-To run the webida server in single, all-in-one process, edit webida.conf & copy it to /etc/init. For service-per-process mode, edit & copy files in src/system-configs/upstart-configs/units (You can't install both of them in a same host) 
+To run the webida server in single, all-in-one process, edit webida.conf & copy it to /etc/init. For service-per-process mode, edit & copy files in src/system-configs/upstart-configs/units (You can't install both of them in a same host). Be sure to have right configuration, enabled reverse proxy & proxy unit in webdia server configuration file. 
 
 Finally, as for other upstart jobs, you should run initctl to apply new configuration scripts. 
 ```
