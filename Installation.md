@@ -3,12 +3,33 @@
 
 ## Download  Webida server & install npm dependencies 
 
-Webida server uses various npm packages specified in the package.json in "<source dir>/src/server" directory. Before running server, these libraries should be installed. You can run "npm install" command at the "<source dir>/src/server" directory.
+Downloading is easy : just clone repository. Since Webida server uses various npm packages, Before running server, these libraries should be installed. You can run "npm install" command at the "<source dir>/src/server" directory.
 
+    $ cd /home/webida
     $ git clone git@github.com:webida/webida-server.git
     $ cd ./src/server
     $ npm install
     $ sudo npm install -g webida-server-tools 
+
+#### Howto resolve 'installMany' warning
+ 
+In some systems, you'll find that npm install command spits warnings with connect-sqlite3, that cannot run node-pre-gyp bundled with the package. 
+
+```
+npm WARN package.json webida-server@0.0.41 No repository field.
+npm WARN package.json webida-server@0.0.41 No license field.
+npm WARN installMany node-pre-gyp was bundled with sqlite3@3.1.1, but bundled package wasn't found in unpacked tree
+npm WARN cannot run in wd sqlite3@3.1.1 node-pre-gyp install --fallback-to-build (wd=/home/webida/webida-server/src/server/node_modules/connect-sqlite3/node_modules/sqlite3)
+```
+
+When you see this error, you should install node-pre-gyp and install sqlite3 dependency manually 
+
+```
+$ sudo npm install -g node-pre-gyp
+$ cd (
+$ cd src/server/node_modules/connect-sqlite3/node_modules/sqlite3
+$ node-pre-gyp install 
+```
 
 #### Source Structure 
 
@@ -138,6 +159,9 @@ If you want to run each server as different process, you can specify the server 
 
 "auth0" is instance name of service that specified in conf.js in src/server/conf directory. We recommendd you not change the name of each service instances. 
 
+#### error with connect-sqlite3 module running unit-maniger
+
+Although We're moving to redis cache and will remove server session stores soon, currently we use sqlite3-based session store. Sorry for inconvinience. In some system, connect-sqlite3 cannot fetch pre-built sqlite3 node module via node-pre-gyp so well. 
 
 #### Adding upstart configurations  
 
