@@ -13,7 +13,7 @@ In other words, all server runs in single process. and you can see all server's 
 
 If you want to run each server as different process, you can specify the server instance name as "svc" when you run server as follow.
 
-    $ node unit-manager.js svc=auth0
+    $ sudo -u webida node unit-manager.js svc=auth0
 
 "auth0" is instance name of service that specified in conf.js in src/server/conf directory. We recommendd you not change the name of each service instances. 
 
