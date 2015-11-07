@@ -5,8 +5,8 @@
 - [[Prerequisites]] ([[en|Prerequisites]] / [[ko|설치 전 준비]])
   - [[LXC Configuration]] ([[en|LXC Configuration]] / [[ko|LXC 설정]])
 - [[Installation]]
-- [[Installation on VM image]]
-- [[Advanced Installation]]
+  - [[Configurations]]
+  - [[Using VM image]]
 - [[Configurations]]
 - [[Run]]
 - [[Uninstallation]]
