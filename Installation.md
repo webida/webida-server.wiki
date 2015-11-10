@@ -6,7 +6,7 @@
 Downloading is easy : just clone webida server repository. Since Webida server uses various npm packages, before running server, these libraries should be installed. You can run "npm install" command at the "<source dir>/src/server" directory.
 
     $ cd /home/webida
-    $ git clone https://github.com:webida/webida-server.git
+    $ git clone https://github.com/webida/webida-server.git
     $ cd ./src/server
     $ npm install
     $ sudo npm install -g webida-server-tools 
