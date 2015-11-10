@@ -133,6 +133,8 @@ As other apps, system apps should be registere in DB with proper oAuth secret & 
 The app-install.js initialize app-related tables in DB & insert rows for system apps & do some optimization jobs if needed. If something goes wrong, you may want to register system-apps again from scratch. DB tables. In that case, you should run app-uninstall.sh. 
 
 ```
+$ sudo su webida 
+ (your shell password)
 $ cd /home/webida/webida-server
 $ ./update-system-apps.sh 
 $ cd src/server
