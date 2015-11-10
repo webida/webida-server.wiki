@@ -141,6 +141,7 @@ $ sudo su webida
  (your shell password) 
 $ ./update-system-apps.sh 
 $ cd src/server
+$ export RELEASE_BUILD=1
 $ node app-uninstall.sh
 $ node app-install.sh
 ```
