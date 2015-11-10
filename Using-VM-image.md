@@ -7,7 +7,7 @@ Webida Server VM Image is built on Ubuntu 14.04.3 from VirtualBox.
 
 Most configurations are using default. Quota support is enabled via XFS (/home partition is the XFS partition) Read [[Prerequisites]] and [[Installation]] guide first what's done in the image. 
 
-** Since VM is not so well-tuned and and has very limited disk size, you should not use the VM for real services. VM is provided for test, develpment & short demonstration purpose only ** 
+** Since VM is not so well-tuned and and has very limited disk size, you should not use the VM for a real service. The VM image is provided for test, development & short demonstration purpose only ** 
 
 
 ## First step
