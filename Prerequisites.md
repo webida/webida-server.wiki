@@ -41,7 +41,7 @@ You can install Oracle JDK instead of Open JDK. Just keep 'java & javac' binary 
 * git is required to use 'git' feature in Webida IDE
 * mysql-client is required to access MySQL server, where users credential, ACL and other important stuffs are indexed. 
 
-#### Install Node.js (test on version **4.2.1**) 
+#### Install Node.js (test on version **4.2.2**) 
 
 Download the latest long-term-support pre-built binary from nodejs website [http://nodejs.org/download](http://nodejs.org/download) and copy it to /usr/local. currently, Weibda supports nodejs 4.x only. 
 (We'll test on Nodejs 5.x, soon) Since some node modules that Webida server depends on are using native
@@ -49,9 +49,9 @@ code, they have to be bound to some node.js engine versions) Use nvm, if you pre
 versions. 
 
 ```
-$ wget http://nodejs.org/dist/v4.2.1/node-v4.2.1-linux-x64.tar.gz
-$ tar zxvf node-v4.2.1-linux-x64.tar.gz
-$ cd node-v4.2.1-linux-x64
+$ wget http://nodejs.org/dist/v4.2.2/node-v4.2.2-linux-x64.tar.gz
+$ tar zxvf node-v4.2.2-linux-x64.tar.gz
+$ cd node-v4.2.2-linux-x64
 $ sudo cp -r * /usr/local/
 ```
 
