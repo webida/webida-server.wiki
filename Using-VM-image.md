@@ -22,20 +22,17 @@ Using virtualbox, you should enable NAT networking via virtual box manager and s
 
 * VM is configured to use 10.0.2.6 IP statically, not via DHCP. Edit /etc/network/interfaces to be suitable for your virtualbox config. 
 * You should also edit LXC network configuration. VM assigns LXC networks to 10.0.3.* ; If you want to change the IP range (not to conflict with your 10.x VM networks) change LXC networking configuration first. 
-* Open all ports used in conf.js 
 * Enable port-forwarding to VM with virtual box manager. If your VM has IP 10.0.2.6
   * 0.0.0.0:2222 -> 10.0.2.6:22
   * 0.0.0.0:5001 -> 10.0.2.6:5001
   * 0.0.0.0:5002 -> 10.0.2.6:5002
   * 0.0.0.0:5003 -> 10.0.2.6:5003
   * 0.0.0.0:5004 -> 10.0.2.6:5004
-  * 0.0.0.0:5005 -> 10.0.2.6:5005
-  * 0.0.0.0:5006 -> 10.0.2.6:5006
-  * 0.0.0.0:5007 -> 10.0.2.6:5007
   * 0.0.0.0:5008 -> 10.0.2.6:5008
-  * 0.0.0.0:5009 -> 10.0.2.6:5009
   * 0.0.0.0:5010 -> 10.0.2.6:5010
-
+  * 0.0.0.0:5011 -> 10.0.2.6:5011
+  * 0.0.0.0:5090 -> 10.0.2.6:5090
+ * If you specified some other ports in conf.js, then you shuold change port-forwarding configurations, too. 
 
 After setting complete, Run lxc-execute -f /home/webida/lxc/webida/config and test container can access external networks via git or curl. 
 
