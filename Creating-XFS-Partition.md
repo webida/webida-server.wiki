@@ -32,7 +32,7 @@ Check the contents of `/etc/fstab` file:
     /dev/sda6   /webida-btrfs   btrfs   defaults    1   2
     /dev/sda7   /webida         xfs defaults, pquota     1   2
 
-Modify webida-server configuration file. See [[Configuration]] where's the configuration file & how to change configurable properties 
+Modify webida-server configuration file. See [[Configurations]] where's the configuration file & how to change configurable properties.(You should change conf.servies.fs.linuxfs)
 
     // conf.js
 
