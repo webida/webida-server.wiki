@@ -9,7 +9,7 @@
 ```
 $ cd /home/webida 
 $ mkdir lxc
-$ sudo lxc-create -P ./lxc -t download -n webida -- -d ubuntu -r trusty -a amd64
+$ sudo lxc-create -P /home/webida/lxc -t download -n webida -- -d ubuntu -r trusty -a amd64
 $ sudo lxc-start -n webida -f ./lxc/webida/config
 ```
 
