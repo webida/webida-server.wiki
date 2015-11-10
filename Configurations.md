@@ -2,7 +2,7 @@
 
 <server source>/src/server/conf/default-conf.js provides default configuration. You should copy the file to conf.js and edit all necessary configurations to update Weida server easily, without resolving conflicts. it's script but can be edited for it's ignored in .gitignore already. 
 
-## Configurating Webida server 
+#### Configurating Webida server 
 
 Before editing configuration file, you should decide to use reverse proxy or not. 
 
@@ -37,16 +37,31 @@ You should change or set these values before running services.
 
 * conf.units : see below section
 
-## Configuring units 
+#### Configuring units 
 
 Unit is a 'server module' of Webida server, that runs its own http(s) services and provides API to client or other units. If you want to use reverse proxy, You should enable proxy unit (disabled by default). If you want to spread unit services to multiple hosts, you should change unit array's values. convention for unit name for services is adding 0,1,2,3,... to service type of the unit.  
 
-## Checking configuration file 
+#### Checking configuration file 
 
 Run conf.js with node. conf.js will check conf object values refering invalid paths. And best feature is node wil check syntax and throw error when the script is broken. Run ```node conf.js``` always if you changed something in the file before (re)starting server process. 
  
-## Serving Webida with HTTPS
+#### Serving Webida with HTTPS
 
 * to use https, we recommend you enable useReverseProxy option. 
 * First of all, buy or receive 3 files : SSL key, certification & CA certification. 
 * As many other servies, you have to set the path of the files in configuratino file. grep WEBIDA_SSL in conf.js & change the paths to your own. Or, put the files in $WEBIDA_HOME/keys. 
+
+
+## System configuration 
+
+#### Edit sudoers 
+Before running Webida server, you should give webdia user some previleges to run some sudo actions. 
+```
+    $ cd /home/weibida/webida-server/src/system-configs
+    $ sudo cp ./system-configs/sudoers /etc/sudoers.d/webida
+    $ sudo visudo -f /etc/sudoers.d/webida 
+```
+webida user should be able to run lxc-execute without password
+
+#### XFS 
+If you've set conf.servies.fs.linuxfs to XFS or BTRFS, you may have to change fstab & configuration file. See [[Creating XFS Partition]] for details. 
