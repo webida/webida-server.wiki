@@ -101,7 +101,7 @@ $ node ./conf.js
 
 ## Initialize Servers
 
-Auth & FS server requires 'installation' process to initialize Database. App servers need installtion too, to install basic system apps including Webida IDE (Yes, you may want to run this app). 
+Auth & FS server requires 'installation' process to initialize Database. App server need installtion too, to install basic system apps including Webida IDE (Yes, you may want to run this app). While initializing servers, you should use 'webida' user, not your own shell account  
 
 ```
 $ sudo su webida 
@@ -132,12 +132,13 @@ As other apps, system apps should be registere in DB with proper oAuth secret & 
 
 #### Initializing / Re-initializing app server 
 
-The app-install.js initialize app-related tables in DB & insert rows for system apps & do some optimization jobs if needed. If something goes wrong, you may want to register system-apps again from scratch. DB tables. In that case, you should run app-uninstall.sh. 
+The app-install.js initialize app-related tables in DB & insert rows for system apps & do some optimization jobs if needed. If something goes wrong, you may want to register system-apps again from scratch. DB tables. In that case, you should run app-uninstall.sh. You should run the installation scripts with webida user. 
 
 ```
-$ sudo su webida 
- (your shell password)
 $ cd /home/webida/webida-server
+$ sudo chown -R webida:webida src/server/app/systemapps  
+$ sudo su webida 
+ (your shell password) 
 $ ./update-system-apps.sh 
 $ cd src/server
 $ node app-uninstall.sh
