@@ -121,3 +121,7 @@ Each domain should be be bound to each module's service port in the configuratio
 ## LXC Container
 
 Before install webida server, create and config LXC container first. Read [[LXC Configuration]]
+
+## Using quota with XFS 
+
+If you want to set users' quota, you should prepare an XFS or BTRFS partition in your system. Read [[Creating XFS Partition]]
