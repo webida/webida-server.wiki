@@ -88,7 +88,7 @@ $ cd webida-server/src/server/conf
 $ cp default-conf.js conf.js 
 ```
 
-Now you have conf.js. See [[Configuration]] guide how & what you have to do with configuration file. 
+Now you have conf.js. See [[Configurations]] guide how & what you have to do with configuration file. 
 
 ** Before proceeding to next step, check your configuration file has no error or invalid paths. **
 
