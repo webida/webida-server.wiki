@@ -34,7 +34,7 @@ Using virtualbox, you should enable NAT networking via virtual box manager and s
   * 0.0.0.0:5090 -> 10.0.2.6:5090
  * If you specified some other ports in conf.js, then you shuold change port-forwarding configurations, too. 
 
-After setting complete, Run lxc-execute -f /home/webida/lxc/webida/config and test container can access external networks via git or curl. 
+After setting complete, Run '''lxc-execute -f /home/webida/lxc/webida/config -n webida-test''' and test container can access external networks via git or curl. 
 
 
 ## Mandatory configurations
