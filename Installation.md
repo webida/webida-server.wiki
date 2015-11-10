@@ -57,7 +57,7 @@ Following box shows directory structure cloned via git, webida-server/
 Some directories are needed by webida user that stores log, workspace data & other stuffs. 
 
 ```
-$ su webida 
+$ sudo su webida 
   (input password)
 $ cd /home/webida 
 $ mkdir apps 
@@ -104,6 +104,8 @@ $ node ./conf.js
 Auth & FS server requires 'installation' process to initialize Database. App servers need installtion too, to install basic system apps including Webida IDE (Yes, you may want to run this app). 
 
 ```
+$ sudo su webida 
+  (input password)
 $ cd src/server/
 $ node auth-install.js
 $ node fs-install.js 
