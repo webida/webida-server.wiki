@@ -60,7 +60,7 @@ $ sudo cp -r * /usr/local/
 **If you want to work with root account, be sure to have /usr/local/bin is on your path**
  
 ```
-Install -g grunt-cli pac forever 
+npm install -g grunt-cli pac forever 
 ```
 * pac, grunt-cli is needed to build webida system apps, including IDE & dashboard
 * forever is needed to run Webida server with provided upstart configuration files 
