@@ -42,9 +42,9 @@ In the container, we recommend to move the home directory of webida user to /fs,
 
 ```
 # apt-get install git-svn lxc openjdk-7-jdk
-# wget http://nodejs.org/dist/v4.2.1/node-v4.2.1-linux-x64.tar.gz
-# tar zxvf node-v4.2.1-linux-x64.tar.gz
-# cd node-v4.2.1-linux-x64
+# wget http://nodejs.org/dist/v4.2.2/node-v4.2.2-linux-x64.tar.gz
+# tar zxvf node-v4.2.2-linux-x64.tar.gz
+# cd node-v4.2.2-linux-x64
 # sudo cp -r * /usr/local/
 # npm install -g grunt-cli 
 ```
