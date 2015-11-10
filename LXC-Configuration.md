@@ -49,7 +49,7 @@ In the container, we recommend to move the home directory of webida user to /fs,
 # npm install -g grunt-cli 
 ```
 
-Some (node) packages should be installed 'in' the container as they are installed in the host. ** Do not omit lxc, especially in ubuntu host. init.lxc command should be populated into container to run lxc-execute.** You should also install node.js & grunt to support build webapps via terminal. If you want to add
+Some (node) packages should be installed 'in' the container as they are installed in the host. **Do not omit lxc, especially in ubuntu host. init.lxc command should be populated into container to run lxc-execute.** You should also install node.js & grunt to support build webapps via terminal. If you want to add
 some other tools & features then you can add any them in the container like above. Since some git commands are
 executed in the container, you must not omit git. 
 
