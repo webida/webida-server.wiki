@@ -104,6 +104,8 @@ $ node ./conf.js
 Auth & FS server requires 'installation' process to initialize Database. App server need installtion too, to install basic system apps including Webida IDE (Yes, you may want to run this app). While initializing servers, you should use 'webida' user, not your own shell account  
 
 ```
+$ cd /home/webida/webida-server
+$ sudo chown -R webida:webida src/server/app/systemapps  
 $ sudo su webida 
   (input password)
 $ cd src/server/
@@ -145,4 +147,3 @@ $ export RELEASE_BUILD=1
 $ node app-uninstall.sh
 $ node app-install.sh
 ```
-
