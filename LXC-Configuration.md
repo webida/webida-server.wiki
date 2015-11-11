@@ -7,10 +7,8 @@
 # Create & Run Container
 
 ```
-$ cd /home/webida 
-$ mkdir lxc
-$ sudo lxc-create -P /home/webida/lxc -t download -n webida -- -d ubuntu -r trusty -a amd64
-$ sudo lxc-start -n webida -f ./lxc/webida/config
+$ sudo lxc-create lxc-create -t download -n webida -- -d ubuntu -r trusty -a amd64
+$ sudo lxc-start -n webida 
 ```
 
 if you want to use some other directory to keep your container's root file system, you may have to set proper paths in Webida server configuration file. See [[Configuration]] what to change. 
@@ -41,7 +39,7 @@ In the container, we recommend to move the home directory of webida user to /fs,
 ### Install packages & node.js 
 
 ```
-# apt-get install git-svn lxc openjdk-7-jdk
+# apt-get install wget git-svn lxc openjdk-7-jdk
 # wget http://nodejs.org/dist/v4.2.2/node-v4.2.2-linux-x64.tar.gz
 # tar zxvf node-v4.2.2-linux-x64.tar.gz
 # cd node-v4.2.2-linux-x64
@@ -164,4 +162,3 @@ And restart lxc services:
 If you want to use some different network configuration for each container that runs in your host, you should modify Webida server's configuration file to assign proper IP's to each containers. (For security & protection from collision, each webida terminal runs under differnt container with different IP.) So, prepare 'enough' IP range for users, at least 3x(number of concurrent IDE sessions)
 
 If your host has 10.x.y.z IP, (maybe in some NAT network or virtual machine), then you must change Webida server configuration to set up proper IP range, gateway & subnet mask for containers to avoid collision with with host network. 
-
