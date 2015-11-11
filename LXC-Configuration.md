@@ -11,7 +11,7 @@ $ sudo lxc-create lxc-create -t download -n webida -- -d ubuntu -r trusty -a amd
 $ sudo lxc-start -n webida 
 ```
 
-if you want to use some other directory to keep your container's root file system, you may have to set proper paths in Webida server configuration file. See [[Configuration]] what to change. 
+Now you have a new container, 'webida', in /var/lib/lxc. If you want to use some other directories then default, you should edit lxc path in /etc/lxc/lxc.conf. We don't recommend move your contaienr out of default lxc path, /var/lib/lxc/, without editing the lxc path in lxc.conf 
 
 # Prepare the container 
 
@@ -32,8 +32,9 @@ Following instructions should be run in the container, with root shell. Before s
 # usermod -d /fs webida
 
 ```
+If the host's webida user has uid 1000, then you may found the uid is used for ubuntu, already. You can change the id of ubuntu into webida, or change the uid of host webida user to 1000. Since the ubuntu account has sudoer previlege, it's better to create new webdia user and change the host /etc/passwd file. 
 
-In the container, we recommend to move the home directory of webida user to /fs, where the workspace volume of each user is mounted, to give them easier access. The root file system should be read-only. 
+Don't forget moving the home directory of webida user to /fs, where the workspace volume of each user is mounted, to give them easier access. The root file system should be read-only. 
 
 
 ### Install packages & node.js 
@@ -112,12 +113,6 @@ EOF
 else
         git --no-pager "${ARGS[@]}"
 fi
-
-#if [ $? -ne 0 ]; then
-#    echo "Note: If using SSH protocol, you need to verify the private key(id_rsa) in the following location."
-#    echo " > \$HOME/.userinfo/id_rsa"
-#fi
-
 ```
 
 ## Stop the container & set-up networking 
