@@ -65,6 +65,7 @@ npm install -g grunt-cli pac forever node-pre-gyp
 * pac, grunt-cli is needed to build webida system apps, including IDE & dashboard
 * forever is needed to run Webida server with provided upstart configuration files 
 * node-pre-gyp is needed to download some pre-built module, whose bundled node-pre-gyp is broken 
+
 ## Prepare Database 
 
 Install mysql packages and create the user/database. 
