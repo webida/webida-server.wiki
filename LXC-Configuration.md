@@ -84,15 +84,8 @@ do
         fi
 done
 
-#if [ -f $SSH_KEY ]; then
-#    echo "ssh -q -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -i $SSH_KEY \$@" > $TMP_SSH
-#    chmod +x $TMP_SSH
-#    export GIT_SSH=$TMP_SSH
-#fi
-
 #git Run the git command
 if [ ! -z $AUTH_ID ] ;then
-#expect -d <<EOF
 expect <<EOF
 set timeout -1
 spawn -noecho git --no-pager ${ARGS[@]}
