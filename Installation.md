@@ -67,16 +67,8 @@ $ mkdir build
 $ exit
 ```
 
-Check permissions above directories that webida user has permissions to write. We recommend you to put lxc directory (where you created webida container) & webida-server (cloned git directory) directory in /home/webida, too. After creating all directories, your /home/webida directory may look like this 
+Check permissions above directories that webida user has permissions to write. We recommend you to put lxc directory (where you created webida container) & webida-server (cloned git directory) directory in /home/webida, too. 
 
-    /webida-server      server source directory
-    /apps               apps (including system apps) deployed on this server  
-    /fs                 users' workspaces 
-    /log                log files Webida server emits  
-    /lxc                LXC container configuration & root file system for Webida server 
-    /sessions           http session DB files
-    /build              intermediate directory for app building jobs  
- 
 ## Create & Edit conf.js 
 
 Webida server uses src/server/conf/default-conf.js as configuration file. As the name shows, it's default configuration file. To update Webida server easily, It's better to copy the file into 'real' confiugration
