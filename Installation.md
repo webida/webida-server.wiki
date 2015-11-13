@@ -9,7 +9,6 @@ Downloading is easy : just clone webida server repository. Since Webida server u
     $ git clone https://github.com/webida/webida-server.git
     $ cd ./src/server
     $ npm install
-    $ sudo npm install -g webida-server-tools 
 
 #### Install sqlite3 node module 
  
