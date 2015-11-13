@@ -45,23 +45,23 @@ Don't forget moving the home directory of webida user to /fs, where the workspac
 # tar zxvf node-v4.2.2-linux-x64.tar.gz
 # cd node-v4.2.2-linux-x64
 # sudo cp -r * /usr/local/
-# npm install -g grunt-cli 
+# npm install -g grunt-cli bower 
 ```
 
 Some (node) packages should be installed 'in' the container as they are installed in the host. **Do not omit lxc, especially in ubuntu host. init.lxc command should be populated into container to run lxc-execute.** You should also install node.js & grunt to support build webapps via terminal. If you want to add
 some other tools & features then you can add any them in the container like above. Since some git commands are
-executed in the container, you must not omit git. 
+executed in the container, you must not omit git
 
 ### create git.sh
 
-In the container, git commands are executed under **git.sh**, a simple shell script who wraps real commands and providing credentials given by Web UI. Create the script. 
+In the container, git commands are executed under **git.sh**, a simple shell script who wraps real commands and providing credentials given by Web UI. Create the script in common path, like /usr/bin/ and copy following git.sh file contents into your editor. 
+
 
 ```
 # vi /usr/bin/git.sh
 # chmod +x /usr/bin/git.sh
 ```
 
-copy following git.sh file contents into your editor. 
 git.sh
 
 ```bash
