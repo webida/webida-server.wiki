@@ -20,7 +20,7 @@ Most configurations are using default. Quota support is enabled via BTRFS Read [
 
 Even though VM is ready, there's no free lunch. Log-in with SSH or virtualbox console with shell account webida,  and do configure your VM first. 
 
-First of all, stop webida service. ``` $ sudo stop webida ``` and read [[Configuration]] guide carefully. You have some tasks before launching service again. Then, configure networking of your VM & webida LXC container
+First of all, stop webida service. ``` $ sudo stop webida ``` and read [[Configurations]] guide carefully. You have some tasks before launching service again. Then, configure networking of your VM & webida LXC container
 
 
 ## Network configuration 
