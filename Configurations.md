@@ -67,7 +67,9 @@ webida user should be able to run lxc-execute without password
 If you've set conf.servies.fs.linuxfs to XFS or BTRFS, you may have to change fstab & configuration file. See [[Creating XFS Partition]] for details. 
 
 #### BTRFS
-You should enalbe quota before run 'fs-install.js', 
+You should enalbe quota before run 'fs-install.js' (fs-install.js will fail for the errors from btrfs command) 
 ```
 sudo btrfs enable quota /home/webida
 ```
+If you could not run fs-install.js successfully, you should run fs-uninstall.js first, before running fs-install.js again. 
+
