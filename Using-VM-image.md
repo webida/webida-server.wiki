@@ -1,9 +1,10 @@
 ## About VM Image 
 Webida Server VM Image is built on Ubuntu 14.04.3 from VirtualBox. 
  
-* root password : 
 * shell account : webida / webida
 * MySQL Root password : webida
+
+You can sudo from webida user. 
 
 Most configurations are using default. Quota support is enabled via BTRFS Read [[Prerequisites]] and [[Installation]] guide first what's done in the image. 
 
@@ -70,10 +71,11 @@ If you want to servce https, you may have to change the urls' scheme from http t
 
 * VM has a user, 'webida@webida.org' with password 'webida'. log-in with the webida@webida.org for testing your VM
 
-## Running services without smtp server 
-
-If you want to run service without SMTP service to send sign-up mail, you may have to send activation URL in log file for each user. The URL will work with any browser. 
-
 
 ## Running Service
 ```sudo start webida``` or reboot your VM
+
+
+## Running services without smtp server 
+
+If you want to run service without SMTP service to send sign-up mail, you may have to send activation URL in log file for each user. The URL will work with any browser. 
