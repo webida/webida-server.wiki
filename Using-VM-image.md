@@ -14,13 +14,14 @@ Most configurations are using default. Quota support is enabled via BTRFS Read [
 
 * VM does not support cordova app project 
 * VM does not support java app project 
-* VM has very limited I/O bandwidth normally. We don't recommend more than 10 concurrent sessions. 
+* VM has (usually) very limited I/O bandwidth normally. We don't recommend more than 10 concurrent sessions. 
 
 ## Before configurating your VM 
 
 Even though VM is ready, there's no free lunch. Log-in with SSH or virtualbox console with shell account webida,  and do configure your VM first. 
 
 First of all, stop webida service. ``` $ sudo stop webida ``` and read [[Configuration]] guide carefully. You have some tasks before launching service again. Then, configure networking of your VM & webida LXC container
+
 
 ## Network configuration 
 
@@ -42,7 +43,7 @@ Using virtualbox, you should enable NAT networking via virtual box manager and s
 
 After setting complete, Run '''lxc-start -n webida' and test container can access external networks via git or curl. 
 
-## Mandatory configurations
+## Edit conf.js 
 
 If you have changed LXC network configuration, then edit conf.service.fs.container.lxc.network in conf.js, too. 
 After changing conf.js, always run ``` node conf.js ``` to check. Don't miss to change conf.domain value to your host machine's IP, or some accessbile IP from web browsers. 
@@ -69,8 +70,9 @@ If you want to servce https, you may have to change the urls' scheme from http t
 
 ## Default user account 
 
-* VM has a user, 'webida@webida.org' with password 'webida'. log-in with the webida@webida.org for testing your VM
+* VM has a user, 'webida@webida.org' with password 'webida'. 
 
+log-in with the webida@webida.org for testing your VM
 
 ## Running Service
 ```sudo start webida``` or reboot your VM
