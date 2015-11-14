@@ -8,24 +8,20 @@ You can sudo from webida user.
 
 Most configurations are using default. Quota support is enabled via BTRFS Read [[Prerequisites]] and [[Installation]] guide first what's done in the image. 
 
-** Since VM is not so well-tuned and and has very limited disk size, you should not use the VM for a real service. The VM image is provided for test, development & short demonstration purpose only ** 
-
-## Differnce from normal service set-up 
-
 * VM does not support cordova app project 
-* VM does not support java app project 
+* VM does not support java project  
 * VM has (usually) very limited I/O bandwidth normally. We don't recommend more than 10 concurrent sessions. 
 
 ## Before configurating your VM 
 
 Even though VM is ready, there's no free lunch. Log-in with SSH or virtualbox console with shell account webida,  and do configure your VM first. 
 
-First of all, stop webida service. ``` $ sudo stop webida ``` and read [[Configurations]] guide carefully. You have some tasks before launching service again. Then, configure networking of your VM & webida LXC container
+First of all, stop webida service. ``` $ sudo stop webida ``` and read [[Configurations]] guide carefully. You have some tasks before launching service again. Then, configure networking of your VM & webida LXC container. You may have to shut-down to change networking configurations of your VM. 
 
 
 ## Network configuration 
 
-Using virtualbox, you should enable NAT networking via virtual box manager and should set port-forwarding to the VM.  
+Using virtualbox, you should enable NAT networking via virtual box manager and should set port-forwarding to the VM. 
 
 * VM is configured to use 10.0.2.6 IP statically, not via DHCP. Edit /etc/network/interfaces to be suitable for your virtualbox config.
 * You may have to edit LXC network configuration for your own NAT network configuration. VM assigns LXC networks to 10.0.3.* - If you want to change the IP range (not to conflict with your 10.x VM networks) change LXC networking configuration first and edit conf.js. 
