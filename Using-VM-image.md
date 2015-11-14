@@ -78,4 +78,4 @@ Connect to http://your.ip:5001/ with latest chrome or firefox. VM has a pre-crea
 
 ## Running services without smtp server 
 
-If you want to run service without SMTP service to send sign-up mail, you may have to send activation URL in log file for each user. The URL will work with any browser. 
+If you want to run service without SMTP service to send sign-up mail, you may have to send activation URL in log file for each user. The activation URL will work with any browser.  
