@@ -66,12 +66,14 @@ If you want to servce https, you may have to change the urls' scheme from http t
 
 ## Default user account 
 
-* VM has a user, 'webida@webida.org' with password 'webida'. 
+
 
 log-in with the webida@webida.org for testing your VM
 
 ## Running Service
 ```sudo start webida``` or reboot your VM
+
+Connect to http://your.ip:5001/ with latest chrome or firefox. VM has a pre-created user account, 'webida@webida.org' with password 'webida'
 
 
 ## Running services without smtp server 
