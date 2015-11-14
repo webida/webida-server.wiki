@@ -1,11 +1,11 @@
 ## About VM Image 
 Webida Server VM Image is built on Ubuntu 14.04.3 from VirtualBox. 
  
-* root password : (unset) 
-* shell account : webida-adm / webida
+* root password : 
+* shell account : webida / webida
 * MySQL Root password : webida
 
-Most configurations are using default. Quota support is enabled via XFS (/home partition is the XFS partition) Read [[Prerequisites]] and [[Installation]] guide first what's done in the image. 
+Most configurations are using default. Quota support is enabled via BTRFS Read [[Prerequisites]] and [[Installation]] guide first what's done in the image. 
 
 ** Since VM is not so well-tuned and and has very limited disk size, you should not use the VM for a real service. The VM image is provided for test, development & short demonstration purpose only ** 
 
@@ -41,5 +41,4 @@ After setting complete, Run '''lxc-execute -f /home/webida/lxc/webida/config -n 
 
 * If you have changed LXC network configuration, then edit conf.service.fs.container.lxc.network also
 
- 
 After changing conf.js, always run ``` node conf.js ``` to check 
