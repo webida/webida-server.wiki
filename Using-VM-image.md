@@ -43,8 +43,7 @@ After setting complete, Run '''lxc-start -n webida' and test container can acces
 
 ## Mandatory configurations
 
-* If you have changed LXC network configuration, then edit conf.service.fs.container.lxc.network also
-
+If you have changed LXC network configuration, then edit conf.service.fs.container.lxc.network in conf.js, too. 
 After changing conf.js, always run ``` node conf.js ``` to check 
 
 ## Default user account 
@@ -54,3 +53,7 @@ After changing conf.js, always run ``` node conf.js ``` to check
 ## Running services without smtp server 
 
 If you want to run service without SMTP service to send sign-up mail, you may have to send activation URL in log file for each user. The URL will work with any browser. 
+
+
+## Running Service
+```sudo start webida``` or reboot your VM
