@@ -44,7 +44,7 @@ After setting complete, Run '''lxc-start -n webida' and test container can acces
 ## Mandatory configurations
 
 If you have changed LXC network configuration, then edit conf.service.fs.container.lxc.network in conf.js, too. 
-After changing conf.js, always run ``` node conf.js ``` to check 
+After changing conf.js, always run ``` node conf.js ``` to check. Don't miss to change conf.domain value to your host machine's IP, or some accessbile IP from web browsers. 
 
 ## Fixing oauth client URLS  
 
@@ -64,8 +64,7 @@ mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/pages/auth.
 mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/-/ide/auth.html' where name='webida-client'; 
 ```
 
-If you want to servce https, you may have to change the urls from http://... to https://... 
-
+If you want to servce https, you may have to change the urls' scheme from http to https, also. 
 
 ## Default user account 
 
