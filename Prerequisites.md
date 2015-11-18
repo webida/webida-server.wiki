@@ -41,7 +41,7 @@ You can install Oracle JDK instead of Open JDK. Just keep 'java & javac' binary 
 * git is required to use 'git' feature in Webida IDE
 * mysql-client is required to access MySQL server, where users credential, ACL and other important stuffs are indexed. 
 
-#### Install redis 
+#### Install Redis Server 
 
 Webida server will soon support redis-cluter. So, please install latest redis server 3.0.x 
 ```
