@@ -50,7 +50,7 @@ $ sudo apt-get update
 $ sudo apt-get install redis-server
 ```
 
-Default configuration may work well, but we recommend to check serveral things 
+Default configuration may work well, but consider following recommendations. 
 * Set maxclients to 1024 or under, if you don't want to increase number of maximum file descriptor per user
 * Set maxmemory not to exceed half of your memory. Webida server uses not so much cache usually. 
 * DO NOT change maxmemory-policy, other than volatile-lru. Webida Server may store cache items that should never expire. 
