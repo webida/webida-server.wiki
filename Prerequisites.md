@@ -41,6 +41,21 @@ You can install Oracle JDK instead of Open JDK. Just keep 'java & javac' binary 
 * git is required to use 'git' feature in Webida IDE
 * mysql-client is required to access MySQL server, where users credential, ACL and other important stuffs are indexed. 
 
+#### Install redis 
+
+Webida server will soon support redis-cluter. So, please install latest redis server 3.0.x 
+```
+$ sudo add-apt-repository ppa:chris-lea/redis-server
+$ sudo apt-get update
+$ sudo apt-get install redis-server
+```
+
+Default configuration may work well, but we recommend to check serveral things 
+* Set maxclients to 1024 or under, if you don't want to increase number of maximum file descriptor per user
+* Set maxmemory not to exceed half of your memory. Webida server uses not so much cache usually. 
+* DO NOT change maxmemory-policy, other than volatile-lru. Webida Server may store cache items that should never expire. 
+* You can turn-off disk persistence. 
+
 #### Install Node.js (test on version **4.2.2**) 
 
 Download the latest long-term-support pre-built binary from nodejs website [http://nodejs.org/download](http://nodejs.org/download) and copy it to /usr/local. currently, Weibda supports nodejs 4.x only. 
