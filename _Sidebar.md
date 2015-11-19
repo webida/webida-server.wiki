@@ -7,7 +7,3 @@ Installation & Run
 - [[Configurations]]
 - [[Run]]
 - [[Uninstallation]]
-
-Basics
-
-* [[System Apps|basics-system-applications]]
