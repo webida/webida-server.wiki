@@ -64,7 +64,7 @@ Before running Webida server, you should give webdia user some previleges to run
 webida user should be able to run lxc-execute without password
 
 #### XFS 
-If you've set conf.servies.fs.linuxfs to XFS or BTRFS, you may have to change fstab & configuration file. See [[Creating XFS Partition]] for details. 
+If you've set conf.servies.fs.linuxfs to XFS or BTRFS, you may have to change fstab & configuration file. See [[XFS Guide ]] for details. 
 
 #### BTRFS
 You should enalbe quota before run 'fs-install.js' (fs-install.js will fail for the errors from btrfs command) 
