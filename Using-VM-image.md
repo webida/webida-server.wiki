@@ -6,7 +6,7 @@ Webida Server VM Image is built on Ubuntu 14.04.3 from VirtualBox.
 
 You can sudo from webida user. 
 
-Most configurations are using default. Quota support is enabled via BTRFS Read [[Prerequisites]] and [[Installation]] guide first what's done in the image. 
+Most configurations are using default. Quota support is enabled via BTRFS. Read [[Prerequisites]] and [[Installation]] guide first what's done in the image. 
 
 * VM does not support cordova app project 
 * VM does not support java project  
