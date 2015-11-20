@@ -12,4 +12,4 @@
 
 ## Basics
 
-* [[System Apps (ko)|basics-system-applications]]
+* [[System Apps (ko)|System Applications]]
