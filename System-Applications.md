@@ -1,5 +1,3 @@
-# System Applications
-
 다음의 시스템 애플리케이션들은 webida-server 설치 과정 중 함께 다운로드 되어 설치된다.
 webida-server의 app server에서 사용자 애플리케이션과 같은 방식으로 시스템 애플리케이션과 그 정보를 관리하게 되며 webida-server의 OAuth client로써 동작한다.
 
