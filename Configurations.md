@@ -10,7 +10,7 @@ Before editing configuration file, you should decide to use reverse proxy or not
 
 2) If you don't have DNS service or want to use IP, then you should not use reverse proxy. 
 
-Cchange useReverseProxy variable in conf.js (not conf.useReverseProxy property) to enable/disable. 
+Change useReverseProxy variable in conf.js (not conf.useReverseProxy property) to enable/disable. 
 
  
 #### Using WEBIDA_* environment variables 
