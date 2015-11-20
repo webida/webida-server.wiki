@@ -4,10 +4,10 @@
 
 Create directories for user file system:
 
-    $ sudo mkdir /webida/fs
-    $ soudo chown webida:webida /webida/fs
+    $ sudo mkdir /home/webida/fs
+    $ soudo chown webida:webida /home/webida/fs
 
-Create and Mount XFS to /webida:
+Create and Mount XFS to /home/webida/fs
 
     $ sudo apt-get install xfsprogs
     $ sudo mkfs.xfs </dev/sdaX> # create xfs filesystem
@@ -29,8 +29,7 @@ Check the contents of `/etc/fstab` file:
     # swap was on /dev/sda1 during installation
     UUID=cd6ada1f-5832-4268-a8d2-3df70a167f41 none            swap    sw              0       0
 
-    /dev/sda6   /webida-btrfs   btrfs   defaults    1   2
-    /dev/sda7   /webida         xfs defaults, pquota     1   2
+    /dev/sda7   /home/webida/fs         xfs defaults, pquota     1   2
 
 Modify webida-server configuration file. See [[Configurations]] where's the configuration file & how to change configurable properties.(You should change conf.servies.fs.linuxfs)
 
@@ -40,5 +39,5 @@ Modify webida-server configuration file. See [[Configurations]] where's the conf
     fsPath: process.env.WEBIDA_FS_PATH || '/webida/fs',
     ...
 
-If you preper gather all webida-related files under /home/webida, just create a symbolic link ```ln -s /webida/fs /home/webida/fs``` 
 
+** webida user should be able to run /usr/sbin/xfs_quota without password. see your sudores configuration **
