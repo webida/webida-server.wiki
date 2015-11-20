@@ -8,7 +8,7 @@ Before editing configuration file, you should decide to use reverse proxy or not
 
 1) If you want to open standard ports (80/443) only, you should use reverse proxy. To use reverse proxy, you should have some DNS and add hosts (auth, fs, app, ... ) in the configuration file. 
 
-2) If you don't have DNS service and should use IP, then you should not use reverse proxy. 
+2) If you don't have DNS service or want to use IP, then you should not use reverse proxy. 
 
 Cchange useReverseProxy variable in conf.js (not conf.useReverseProxy property) to enable/disable. 
 
