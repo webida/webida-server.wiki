@@ -1,6 +1,6 @@
 ## Configuraion file 
 
-${server source}/src/server/conf/default-conf.js provides default configuration. You should copy the file to conf.js and edit all necessary configurations to update Weida server easily, without resolving conflicts. it's script but can be edited for it's ignored in .gitignore already. 
+${server source}/src/server/conf/default-conf.js provides default configuration. **You should copy the file to conf.js in same directory** and edit all necessary configurations to update Weida server easily, without resolving conflicts. it's script but can be edited for it's ignored in .gitignore already. 
 
 #### Configurating Webida server 
 
