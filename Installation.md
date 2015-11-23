@@ -10,25 +10,6 @@ Downloading is easy : just clone webida server repository. Since Webida server u
     $ cd ./src/server
     $ npm install
 
-#### Install sqlite3 node module 
- 
-In some systems, you'll find that npm install command spits warnings with connect-sqlite3, that cannot run node-pre-gyp bundled with the package. 
-
-```
-npm WARN package.json webida-server@0.0.41 No repository field.
-npm WARN package.json webida-server@0.0.41 No license field.
-npm WARN installMany node-pre-gyp was bundled with sqlite3@3.1.1, but bundled package wasn't found in unpacked tree
-npm WARN cannot run in wd sqlite3@3.1.1 node-pre-gyp install --fallback-to-build (wd=/home/webida/webida-server/src/server/node_modules/connect-sqlite3/node_modules/sqlite3)
-```
-
-When you see this error, you should install node-pre-gyp and install sqlite3 dependency manually 
-
-```
-$ sudo npm install -g node-pre-gyp
-$ cd node_modules/connect-sqlite3/node_modules/sqlite3
-$ node-pre-gyp install 
-```
-
 #### Source Structure 
 
 Following box shows directory structure cloned via git, webida-server/ 
