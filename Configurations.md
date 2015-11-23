@@ -50,8 +50,9 @@ Run conf.js with node. conf.js will check conf object values refering invalid pa
 * to use https, we recommend you enable useReverseProxy option. 
 * First of all, buy or receive 3 files : SSL key, certification & CA certification. 
 * As many other servies, you have to set the path of the files in configuratino file. grep WEBIDA_SSL in conf.js & change the paths to your own. Or, put the files in $WEBIDA_HOME/keys. 
+* After changing config.js, then you should fix oauth_client table in DB, as follwing section. 
 
-#### Fixing oauth client URLS  
+#### Changing IP/domain/protocol of your service 
 
 When you have changed IP or domain of your webida service (editing conf.js), you have to fix installed system apps' oauth client information for your system. If you want to access your system with IP xxx.yyy.zzz.www, then change redirect URL's domain from your old IP (172.21.100.153 as example, our VM image) to xxx.yyy.zzz.www 
 
@@ -68,6 +69,7 @@ mysql> select name, redirect_url from oauth_client;
 
 mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/pages/auth.html' where name='app-dashboard'; 
 mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/-/ide/auth.html' where name='webida-client'; 
+```
 
 If you want to re-install all system apps, you have to uninstall app-server and auth-server, and have to install them again. 
 
@@ -92,7 +94,4 @@ You should enalbe quota before run 'fs-install.js' (fs-install.js will fail for 
 sudo btrfs enable quota /home/webida
 ```
 If you could not run fs-install.js successfully, you should run fs-uninstall.js first, before running fs-install.js again. 
-
-
-## Changing machine IP or domain name 
 
