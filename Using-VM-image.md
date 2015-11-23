@@ -48,18 +48,9 @@ After changing conf.js, always run ``` node conf.js ``` to check. Don't miss to 
 
 ## Fixing oauth client URLS  
 
-You have to fix installed system apps' oauth client information for your system. If you want to access your system with IP xxx.yyy.zzz.www, then change redirect URL's domain from 172.21.100.153 to xxx.yyy.zzz.www 
+As mentioned in [[Configurations]] guide, you need to change oauth client informations stored in DB. 
 ```
 $ mysql -uwebida -pwebida webida
-
-mysql> select name, redirect_url from oauth_client;
-+---------------+--------------------------------------------+
-| name          | redirect_url                               |
-+---------------+--------------------------------------------+
-| app-dashboard | http://172.21.100.153:5001/pages/auth.html |
-| webida-client | http://172.21.100.153:5001/-/ide/auth.html |
-+---------------+--------------------------------------------+
-
 mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/pages/auth.html' where name='app-dashboard'; 
 mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/-/ide/auth.html' where name='webida-client'; 
 ```
