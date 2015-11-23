@@ -85,25 +85,10 @@ $ node fs-install.js
 $ ../../update-system-apps.sh 
 $ node app-install.js 
 ```
-** DO NOT RUN app-install.js without running auth-install.sh, fs-install.sh & update-system-apps.sh. **
+**DO NOT RUN app-install.js without running auth-install.sh, fs-install.sh & update-system-apps.sh.**
 
-#### Updating system apps 
 
-System apps are our default HTML applications for every Webida users. <source root>/update-system-apps.sh will update default client HTML application. Or following command will download & update default application.
-
-    $ cd <source dir>
-    $ ./update-system-apps.sh
-
-    # OR
-
-    $ git submodule update --init --recursive
-    $ git submodule foreach git pull origin master
-
-#### Changing system apps' deployment decriptors in conf.js 
-
-As other apps, system apps should be registere in DB with proper oAuth secret & redirect URL. Default system applications deployment descroptors are contained  in <soruce dir>/src/server/conf/default-conf.js. Since you've copied default-conf.js to conf.js, you shuould set proper descriptors in conf.js file. See [[Configuration]] for detail. 
-
-#### Initializing / Re-initializing app server 
+#### Re-initializing app server 
 
 The app-install.js initialize app-related tables in DB & insert rows for system apps & do some optimization jobs if needed. If something goes wrong, you may want to register system-apps again from scratch. DB tables. In that case, you should run app-uninstall.sh. You should run the installation scripts with webida user. 
 
