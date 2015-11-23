@@ -43,7 +43,6 @@ $ cd /home/webida
 $ mkdir apps 
 $ mkdir log
 $ mkdir fs
-$ mkdir sessions
 $ mkdir build
 $ exit
 ```
@@ -86,7 +85,7 @@ $ node fs-install.js
 $ ../../update-system-apps.sh 
 $ node app-install.js 
 ```
-** DO NOT RUN app-install.js without running update-system-apps.sh. You should also set proper deployment descriptors in conf.js ** 
+** DO NOT RUN app-install.js without running auth-install.sh, fs-install.sh & update-system-apps.sh. **
 
 #### Updating system apps 
 
