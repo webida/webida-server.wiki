@@ -67,8 +67,7 @@ mysql> select name, redirect_url from oauth_client;
 | webida-client | http://172.21.100.153:5001/-/ide/auth.html |
 +---------------+--------------------------------------------+
 
-mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/pages/auth.html' where name='app-dashboard'; 
-mysql> update oauth_client recirect_url='http://xxx.yyy.zzz.www:5001/-/ide/auth.html' where name='webida-client'; 
+mysql> update oauth_client redirect_url = replace(redirect_url, '172.21.100.153', 'xxx.yyy.zzz.www');
 ```
 
 If you want to re-install all system apps, you have to uninstall app-server and auth-server, and have to install them again. 
