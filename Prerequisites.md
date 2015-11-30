@@ -140,7 +140,7 @@ Before install webida server, create and config LXC container first. Read [[LXC 
 
 ## Using quota with XFS 
 
-If you want to set users' quota, you should prepare an XFS or BTRFS partition in your system. Read [[XFS Guide]] for XFS. or, use BTRFS. (Don't miss to enable quota while mounting the partition!) 
+If you want to set users' quota, you should prepare an XFS or BTRFS partition in your system. Read [[XFS Guide]] for XFS. or, use BTRFS. (Don't miss enabling quota via mount option)
 
 
 
