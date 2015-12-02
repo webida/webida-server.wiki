@@ -7,7 +7,7 @@
 # Create & Run Container
 
 ```
-$ sudo lxc-create lxc-create -t download -n webida -- -d ubuntu -r trusty -a amd64
+$ sudo lxc-create -t download -n webida -- -d ubuntu -r trusty -a amd64
 $ sudo lxc-start -n webida 
 ```
 
