@@ -101,7 +101,7 @@ If you are using some 'external' database, create webida user & database to your
 
 ## System set-up 
 
-#### add webida user 
+#### Add webida user 
 
 Webida servers should be run as webida user, with right of sudo. 
 
@@ -112,7 +112,7 @@ $ cat id webida > /tmp/webida.id
 
 **You should know the uid/gid of webida user to set-up LXC container (or your docker image) properly. See /tmp/webida.id when you set-up the container image** 
 
-### Setting DNS (for public service only) 
+#### Setting DNS (for public service only) 
 
 By default, each unit service (server module) of Webida servers owns its own port to serve (from 5001~5010 under default configuration) If you want to provide webida services under plain http/https port only, especially for public service, then request from client (browser) should be proxied via reverse proxy and each unit should be accessed by domain names only, not by IP address or single host domain name as default configuration.  
 
@@ -141,6 +141,4 @@ Before install webida server, create and config LXC container first. Read [[LXC 
 ## Using quota with XFS 
 
 If you want to set users' quota, you should prepare an XFS or BTRFS partition in your system. Read [[XFS Guide]] for XFS. or, use BTRFS. (Don't miss enabling quota via mount option)
-
-
 
