@@ -1,8 +1,66 @@
-## Configuraion file 
+## Configuration files 
 
-${server source}/src/server/conf/default-conf.js provides default configuration. **You should copy the file to conf.js in same directory** and edit all necessary configurations to update Weida server easily, without resolving conflicts. it's script but can be edited for it's ignored in .gitignore already. 
+There are 2 configuration files that should be managed. 
+* ${server source}/src/server/conf/conf.js : Service Configuration File
+* ${server source}/src/server/conf/log.js : Logging Configuration File 
 
-#### Configurating Webida server 
+## Webida Log Configuration
+
+Webida server logs all service logs with syslog, using local6 and local7 facility. ${server source}/src/server/conf/default-log.js provides default configuration. Changing the default-log.js file is ignored for the same configuration is already hard-coded in Webida server. If you want to change logging configuration, **copy the file to log.js in same directory**, especially want to change log level to debug. 
+
+```
+var loggerConfigs = {
+    server: {
+        level:'info',   // should be one of syslog level - debug, info, notice, warning, error, ... fatal
+        facility:'local7',
+        protocol:'unix',
+        path:'/dev/log',
+        humanReadableUnhandledException : true,
+        handleExceptions : true
+    },
+    access : {
+        level:'debug',   // every access log will be logged as 'info' level. do not set higher level than info
+        facility:'local6',
+        protocol:'unix',
+        path:'/dev/log',
+        json:true
+    },
+
+    // there can be many 'server/_request/$reqid'
+    // without this config, all of them has parent of 'server' and will be named as 'request/$reqId'
+    // to controll the log levels of all request logger can be handled here
+    'server/_request' : {
+        tags : { reqId : 'unknown' }, // tags will be overrided by children
+        level : 'debug'
+    }
+};
+module.exports = loggerConfigs; 
+```
+
+* 'server' logger provides default loggers to all server modules. Changing level of 'server' logger to 'warning', most of server loggs will be silienced. Do not set 'debug' level to real service, for performance  
+* Do not chnage 'access' logger log level other than info. 'access' is not a child of 'server' logger 
+* Do not touch protocol & path if you didn't changed syslog configuration not to use log device, /dev/log 
+* Do not remove 'server' and 'access' logger 
+
+#### Log levels 
+
+Syslog has 7 levels. Webida server uses only 4 levels
+* debug
+* info
+* notice (unsed) 
+* warning 
+* error
+* crit (unused)
+* alert (unused)
+* emerg (unused) 
+
+If you want to change log levels, set 'level' value of a logger to one of above levels. Since level names are case sensitive, use lower-case always. 
+ 
+## Webida Service configuration
+
+${server source}/src/server/conf/default-conf.js provides default configuration. **You should copy the file to conf.js in same directory** and edit all necessary configurations to update Weida server easily, without resolving conflicts. it's script but can be edited for it's ignored in .gitignore alread
+
+#### Reverse Proxy
 
 Before editing configuration file, you should decide to use reverse proxy or not. 
 
@@ -84,6 +142,19 @@ Before running Webida server, you should give webdia user some previleges to run
 ```
 webida user should be able to run lxc-execute without password
 
+#### Change syslog configurations 
+
+By default, all webida logs will be logged via syslog, with facilietes local6 and local7. To separate logs from default syslog, you need to configure the syslog daemon on your server. In unbutu server, using rsyslog, copy sample configurations to /etc/rsyslog.d and /etc/logrotate.d 
+
+```
+$ cd /home/webida/webida-server/src/system-configs
+$ sudo cp -f ./rsyslog-configs/60_webida.conf /etc/rsyslog.d
+$ sudo cp -f ./logrotate-configs/webida /etc/logroatate.d 
+$ sudo restart rsyslog
+```
+
+If you changed log facilities from defaults to others, you have to change the syslog configuration and related logrotate configuration, respecting your conf/log.js
+
 #### XFS 
 If you've set conf.servies.fs.linuxfs to XFS or BTRFS, you may have to change fstab & configuration file. See [[XFS Guide ]] for details. 
 
@@ -93,4 +164,3 @@ You should enalbe quota before run 'fs-install.js' (fs-install.js will fail for 
 sudo btrfs enable quota /home/webida
 ```
 If you could not run fs-install.js successfully, you should run fs-uninstall.js first, before running fs-install.js again. 
-
