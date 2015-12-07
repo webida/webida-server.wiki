@@ -6,7 +6,7 @@ There are 2 configuration files that should be managed.
 
 ## Webida Log Configuration
 
-Webida server logs all service logs with syslog, using local6 and local7 facility. ${server source}/src/server/conf/default-log.js provides default configuration. Changing the default-log.js file is ignored for the same configuration is already hard-coded in Webida server. If you want to change logging configuration, **copy the file to log.js in same directory**, especially want to change log level to debug. 
+Webida server logs all service logs with syslog, using local6 and local7 facility. ${server source}/src/server/conf/default-log.js shows default configuration. Changing the default-log.js file does not affect to service but is not recommended for easy update from git repository. If you want to change logging configuration, **copy the file to log.js in same directory**, especially want to change log level to debug. 
 
 ```
 var loggerConfigs = {
@@ -58,7 +58,7 @@ If you want to change log levels, set 'level' value of a logger to one of above 
  
 ## Webida Service configuration
 
-${server source}/src/server/conf/default-conf.js provides default configuration. **You should copy the file to conf.js in same directory** and edit all necessary configurations to update Weida server easily, without resolving conflicts. it's script but can be edited for it's ignored in .gitignore alread
+${server source}/src/server/conf/default-conf.js provides default configuration. **You should copy the file to conf.js in same directory** and edit all necessary configurations to update Weida server easily, without resolving conflicts. it's script but can be edited for it's ignored in .gitignore already. Unlike logging configuration, when 'conf.js' is missing, server will use default-conf.js directly. So, changing default-conf.js will affect to the service if you didn't copy the file to conf.js 
 
 #### Reverse Proxy
 
