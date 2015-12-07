@@ -77,7 +77,6 @@ Many values in configuration can be overrided by environment varialbles, but not
 
 Discarding some 'developers-only' options, in most case, you should set/change following env. variables 
 
-* WEBIDA_LOG_LEVEL (conf.logLevel): plain log level string. Setting the value to 'debug' will slow server perfomance a lot. 
 * WEBIDA_APP_QUOTA_COUNT (conf.: maximum number of apps allowed to be deployed by one user 
 * WEBIDA_APP_QUOTA_SIZE : maximum size of deployable app. 
 * WEBIDA_HTTP_HOST, WEBIDA_HTTP_SERVERS : binding address of the servers. We don't recommend you to change binding addresses other than default (0.0.0.0). Use firewall and other shiny network security tools to protect server from illegal access. 
@@ -85,7 +84,6 @@ Discarding some 'developers-only' options, in most case, you should set/change f
 #### Important configuration object values 
 
 You should change or set these values before running services. 
-* conf.logLevel (see above section) 
 * conf.workerInfo : Although not enabled by default, it's recommended to enable this option usually. set proper number of worker count, but no more than the number of CPU cores. 
 * conf.dataMapperConf.connectors : set access credential to your DB. DO NOT USE DEFAULT. for security. 
 * conf.signup : you should configure this object to send emails to activate account. DO NOT USE DEFAULT, for it would not work.
