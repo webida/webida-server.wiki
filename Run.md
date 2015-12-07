@@ -29,16 +29,3 @@ Finally, as for other upstart jobs, you should run initctl to apply new configur
 $ sudo /sbin/initctl reload-configuration
 ```
 
-#### Change syslog configurations 
-
-By default, all webida logs will be logged via syslog, with facilietes local6 and local7. To separate logs from default syslog, you need to configure the syslog daemon on your server. In unbutu server, using rsyslog, copy sample configurations to /etc/rsyslog.d and /etc/logrotate.d 
-
-```
-$ cd /home/webida/webida-server/src/system-configs
-$ sudo cp -f ./rsyslog-configs/60_webida.conf /etc/rsyslog.d
-$ sudo cp -f ./logrotate-configs/webida /etc/logroatate.d 
-$ sudo restart rsyslog
-```
-
-If you changed log facilities from defaults to others, you have to change the syslog configuration and related logrotate configuration, respecting your conf/log.js
-
