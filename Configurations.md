@@ -8,39 +8,12 @@ There are 2 configuration files that should be managed.
 
 Webida server logs all service logs with syslog, using local6 and local7 facility. ${server source}/src/server/conf/default-log.js shows default configuration. Changing the default-log.js file does not affect to service but is not recommended for easy update from git repository. If you want to change logging configuration, **copy the file to log.js in same directory**, especially want to change log level to debug. 
 
-```
-var loggerConfigs = {
-    server: {
-        level:'info',   // should be one of syslog level - debug, info, notice, warning, error, ... fatal
-        facility:'local7',
-        protocol:'unix',
-        path:'/dev/log',
-        humanReadableUnhandledException : true,
-        handleExceptions : true
-    },
-    access : {
-        level:'debug',   // every access log will be logged as 'info' level. do not set higher level than info
-        facility:'local6',
-        protocol:'unix',
-        path:'/dev/log',
-        json:true
-    },
-
-    // there can be many 'server/_request/$reqid'
-    // without this config, all of them has parent of 'server' and will be named as 'request/$reqId'
-    // to controll the log levels of all request logger can be handled here
-    'server/_request' : {
-        tags : { reqId : 'unknown' }, // tags will be overrided by children
-        level : 'debug'
-    }
-};
-module.exports = loggerConfigs; 
-```
-
 * 'server' logger provides default loggers to all server modules. Changing level of 'server' logger to 'warning', most of server loggs will be silienced. Do not set 'debug' level to real service, for performance  
 * Do not chnage 'access' logger log level other than info. 'access' is not a child of 'server' logger 
 * Do not touch protocol & path if you didn't changed syslog configuration not to use log device, /dev/log 
 * Do not remove 'server' and 'access' logger 
+* If you already have some other services that uses local* facilities, change log.js to other facilities 
+* Rotating log files will be done with logrotate service of your system
 
 #### Log levels 
 
