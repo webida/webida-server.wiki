@@ -41,7 +41,6 @@ $ sudo su webida
   (input password)
 $ cd /home/webida 
 $ mkdir apps 
-$ mkdir log
 $ mkdir fs
 $ mkdir build
 $ exit
