@@ -13,3 +13,4 @@
 ## Basics
 
 * [[System Apps (ko)|System Applications]]
+* [[Database Schema]]
