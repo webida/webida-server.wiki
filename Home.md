@@ -12,5 +12,6 @@
 
 ## Basics
 
+* [[Overall Architecture]]
 * [[System Apps (ko)|System Applications]]
 * [[Database Schema]]
