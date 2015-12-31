@@ -126,6 +126,15 @@ $ sudo restart rsyslog
 
 If you changed log facilities from defaults to others, you have to change the syslog configuration and related logrotate configuration, respecting your conf/log.js
 
+#### git.sh
+You should copy git.sh file to the /usr/bin that enables remote git commands.
+
+```
+$ cd /home/webida/webida-server/src/server/fs/bin
+$ sudo cp -f git.sh /usr/bin
+$ sudo chmod +x /usr/bin/git.sh
+```
+
 #### XFS 
 If you've set conf.servies.fs.linuxfs to XFS or BTRFS, you may have to change fstab & configuration file. See [[XFS Guide ]] for details. 
 
