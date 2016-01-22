@@ -107,10 +107,11 @@ Webida servers should be run as webida user, with right of sudo.
 
 ```
 $ sudo adduser webida
-$ cat id webida > /tmp/webida.id
+$ id webida or id webida > /tmp/webida.id
 ```
 
 **You should know the uid/gid of webida user to set-up LXC container (or your docker image) properly. See /tmp/webida.id when you set-up the container image** 
+> You must remember id value. Id value is used in [LXC container set-up](https://github.com/webida/webida-server/wiki/LXC-Configuration#add-webida-user)
 
 #### Setting DNS (for public service only) 
 
@@ -141,4 +142,3 @@ Before install webida server, create and config LXC container first. Read [[LXC 
 ## Using quota with XFS 
 
 If you want to set users' quota, you should prepare an XFS or BTRFS partition in your system. Read [[XFS Guide]] for XFS. or, use BTRFS. (Don't miss enabling quota via mount option)
-
