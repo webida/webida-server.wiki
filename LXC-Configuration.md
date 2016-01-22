@@ -6,12 +6,26 @@
 
 # Create & Run Container
 
+## Create Container
 ```
 $ sudo lxc-create -t download -n webida -- -d ubuntu -r trusty -a amd64
+$ sudo lxc-ls --fancy
+```
+
+`lxc-create` command is creates a lxc container.
+
+`lxc-ls` command is show up the currently created container list.
+
+Now you have a new container, 'webida', in /var/lib/lxc. If you want to use some other directories then default, you should edit lxc path in /etc/lxc/lxc.conf. We don't recommend move your container out of default lxc path, /var/lib/lxc/, without editing the lxc path in lxc.conf 
+
+
+## Run Container
+```
 $ sudo lxc-start -n webida 
 ```
 
-Now you have a new container, 'webida', in /var/lib/lxc. If you want to use some other directories then default, you should edit lxc path in /etc/lxc/lxc.conf. We don't recommend move your contaienr out of default lxc path, /var/lib/lxc/, without editing the lxc path in lxc.conf 
+Now webida lxc container is running. you can see the login view. You do not be able to login webida lxc container. because the webida lxc container has not registered user. You must go to the next step.
+
 
 # Prepare the container 
 
@@ -36,6 +50,7 @@ If the host's webida user has uid 1000, then you may found the uid is used for u
 
 Don't forget moving the home directory of webida user to /fs, where the workspace volume of each user is mounted, to give them easier access. The root file system should be read-only. 
 
+> What is $your_webida_user_uid? If you don't know $your_webida_user_uid, then please read [prerequisites document](https://github.com/webida/webida-server/wiki/Prerequisites#add-webida-user)
 
 ### Install packages & node.js 
 
