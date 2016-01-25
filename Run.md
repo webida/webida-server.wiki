@@ -6,6 +6,9 @@ You can simply run all servers with following command.
     $ cd /home/weibida/webida-server/src/server 
     $ sudo -u webida node unit-manager.js
 
+> Connect to http://your.ip:5001/ with latest chrome or firefox
+
+
 unit-manager.js loads configuration file and run all server instance which specified in the configuration file.
 In other words, all server runs in single process. and you can see all server's log in single log file, nimbus.log 
 
